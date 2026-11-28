@@ -7,6 +7,13 @@ The bar: select an arbitrary chunk in the middle of a 10,000-line method, extrac
 
 When a tool cannot prove a transformation is safe, it **refuses with a clear reason** instead of guessing.
 
+## More AI and Less AI
+
+RiktigRefactor is built with AI coding agents in mind.
+Instead of asking an agent to refactor code, it can run these automated refactorings.
+This should use a fraction of the tokens and produce results of consistently higher quality than direct agentic editing.
+No "slop".
+
 ## Languages
 
 Each language implements the [RiktigRefactor specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), which defines the principles, refactoring specs, protocol, and shared test format.
@@ -40,6 +47,23 @@ Most languages support most of these refactorings:
 - Refactorings that make untestable code easier to test
 - Refactorings that make confusing code easier to read and understand
 - Refactorings for carving independent modules out of shared code
+
+## What it's not
+
+These refactorings are not fast.
+They aim for correctness over performance.
+They don't cache the symbol table between executions, like many IDEs do.
+Be sure to use batch mode if you need to execute multiple refactorings, to save the cost of loading the project repeatedly.
+
+This isn't "best effort".
+These refactorings aren't just about speeding up the kinds of manual editing you might have done otherwise.
+They are about ensuring semantic equivalance (or rejecting the request).
+However, no refactoring is 100% perfect.
+Every change is potentially a breaking change for *someone*.
+See [Hyrum's Law](https://www.hyrumslaw.com/).
+See the "limitations.md" in each project for more details.
+And be sure to open an issue if you find a new limitation or wish to see a limitation addressed.
+Thanks!
 
 ## Get involved
 
