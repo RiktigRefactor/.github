@@ -47,6 +47,7 @@ Most languages support most of these refactorings:
 - Refactorings that make untestable code easier to test
 - Refactorings that make confusing code easier to read and understand
 - Refactorings for carving independent modules out of shared code
+- Refactorings for [Habit Hooks](https://github.com/habit-hooks/habit-hooks)
 
 ## What it's not
 
