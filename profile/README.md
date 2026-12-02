@@ -32,15 +32,30 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 ## Refactorings
 
-### Current
+| Refactoring | C++ | C# | Java | TypeScript | Python |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Rename | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Extract IIFE | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Make method static | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Move static member | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Convert static method to instance method | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Extract object from arguments | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Replace duplicate method with call | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Move to module level | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Remove dead assignment | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Inline variable | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Return from each branch | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Replace parameter with value | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Unroll loop | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Extract constant | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Extract variable | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Inline function | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Remove unused import | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Introduce guard clause | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Extract generator | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Move to module | ❌ | ❌ | ❌ | ❌ | ✅ |
 
-Most languages support most of these refactorings:
-
-- Rename
-- Extract Immediately-Executed Function Expression
-- Make method static
-- Move static member
-- Convert static method to instance method
+✅ available · ❌ not yet
 
 ### Future direction
 
