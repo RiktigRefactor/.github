@@ -39,20 +39,20 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Move static member | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Convert static method to instance method | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Extract object from arguments | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Replace duplicate method with call | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Move to module level | ❌ | — | — | ✅ | ✅ |
+| Replace duplicate method with call | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Move to module level | — | — | — | ✅ | ✅ |
 | Remove dead assignment | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Inline variable | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Return from each branch | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Replace parameter with value | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Unroll loop | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Extract constant | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Extract variable | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Inline function | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Return from each branch | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Replace parameter with value | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Unroll loop | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Extract constant | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Extract variable | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Inline function | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Remove unused import | ❌ | ✅ | ✅ | ✅ | ✅ |
 | Introduce guard clause | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Extract generator | ❌ | — | — | — | ✅ |
-| Move to module | ❌ | — | — | ✅ | ✅ |
+| Extract generator | — | — | — | — | ✅ |
+| Move to module | — | — | — | ✅ | ✅ |
 
 ✅ available · ❌ not yet · — not applicable to the language
 
