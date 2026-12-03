@@ -9,7 +9,7 @@ const FILE = 'profile/build-status.include.md';
 const gh = (...args) => execFileSync('gh', args, { encoding: 'utf8' });
 
 const repos = JSON.parse(gh('repo', 'list', ORG, '--limit', '200', '--no-archived', '--json', 'name,url'))
-  .filter(r => r.name !== '.github')
+  .filter(r => r.name !== '.github' && r.name !== 'RiktigRefactor.VSCode')
   .sort((a, b) => a.name.localeCompare(b.name));
 
 const data = [];

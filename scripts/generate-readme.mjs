@@ -9,7 +9,7 @@ const FILE = 'profile/repos-table.include.md';
 const gh = (...args) => execFileSync('gh', args, { encoding: 'utf8' });
 
 const repos = JSON.parse(gh('repo', 'list', ORG, '--limit', '200', '--no-archived',
-  '--json', 'name,description,url')).filter(r => !['.github', 'RiktigRefactor.Spec'].includes(r.name))
+  '--json', 'name,description,url')).filter(r => !['.github', 'RiktigRefactor.Spec', 'RiktigRefactor.VSCode'].includes(r.name))
   .sort((a, b) => a.name.localeCompare(b.name));
 
 function readme(name) {
