@@ -11,8 +11,8 @@ When a tool cannot prove a transformation is safe, it **refuses with a clear rea
 
 ## More AI and Less AI
 
-RiktigRefactor is built with AI coding agents in mind.
-Instead of asking an agent to refactor code, it can run these automated refactorings.
+RiktigRefactor is built primary for use by AI coding agents.
+Instead of asking an agent to refactor code by editing it, the agent can run these automated refactorings.
 This should use a fraction of the tokens and produce results of consistently higher quality than direct agentic editing.
 No "slop".
 
