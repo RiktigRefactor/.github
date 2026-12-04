@@ -33,28 +33,28 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 | Refactoring | C++ | C# | Java | TypeScript | Python |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Rename | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Extract IIFE | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Make method static | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Move static member | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Convert static method to instance method | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Extract object from arguments | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Replace duplicate method with call | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Move to module level | — | — | — | ✅ | ✅ |
-| Remove dead assignment | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Inline variable | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Return from each branch | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Replace parameter with value | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Unroll loop | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Extract constant | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Extract variable | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Inline function | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Remove unused import | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Introduce guard clause | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Extract generator | — | — | — | — | ✅ |
-| Move to module | — | — | — | ✅ | ✅ |
+| Rename | ⚪ | 🚧 | ⚪ | ⚪ | 🚧 |
+| Extract IIFE | ⚪ | 🚧 | ⚪ | ⚪ | 🚧 |
+| Make method static | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Move static member | ⚪ | 🚧 | ⚪ | ⚪ | 🚧 |
+| Convert static method to instance method | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Extract object from arguments | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Replace duplicate method with call | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Move to module level | — | — | — | ⚪ | ⚪ |
+| Remove dead assignment | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Inline variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Return from each branch | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Replace parameter with value | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Unroll loop | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Extract constant | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Extract variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Inline function | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Remove unused import | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Introduce guard clause | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Extract generator | — | — | — | — | ⚪ |
+| Move to module | — | — | — | ⚪ | ⚪ |
 
-✅ available · ❌ not yet · — not applicable to the language
+✅ available · 🚧 in development · ⚪ prototype: may change behavior · ❌ not yet · — not applicable to the language
 
 ### Future direction
 
