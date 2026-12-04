@@ -56,7 +56,7 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Extract generator | — | — | — | — | ⚪ |
 | Move to module | — | — | — | ⚪ | ⚪ |
 
-✅ available · 🚧 in development · ⚪ prototype: may change behavior · ❌ not yet · — not applicable to the language
+✅ available · 🚧 in development · ⚪ experimental: may change behavior · ❌ not yet · — not applicable to the language
 
 ### Future direction
 
