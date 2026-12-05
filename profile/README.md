@@ -35,10 +35,10 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 | Refactoring | C++ | C# | Java | TypeScript | Python |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Rename | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
-| Extract IIFE | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
+| Rename | ⚪ | ✅ | ⚪ | ⚪ | 🚧 |
+| Extract IIFE | ⚪ | ✅ | ⚪ | ⚪ | 🚧 |
 | Make method static | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Move static member | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
+| Move static member | ⚪ | ✅ | ⚪ | ⚪ | 🚧 |
 | Convert static method to instance method | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Extract object from arguments | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Replace duplicate method with call | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
@@ -58,7 +58,7 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 ✅ available · 🚧 in development · ⚪ experimental: may change behavior · ❌ not yet · — not applicable to the language
 
-For C# and Python, the last adversarial pass over the ✅ refactorings found nothing; it was run by Sonnet, a weaker attacker than Fable, so it is weaker evidence.
+For C#, the last adversarial pass over the ✅ refactorings found nothing; it was run by Sonnet, a weaker attacker than Fable, so it is weaker evidence.
 
 ### Future direction
 
