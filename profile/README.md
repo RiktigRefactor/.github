@@ -45,18 +45,18 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Move to module level | — | — | — | ⚪ | ⚪ |
 | Remove dead assignment | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Inline variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| Inline function | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Return from each branch | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Replace parameter with value | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Unroll loop | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Extract constant | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Extract variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Inline function | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Remove unused import | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Introduce guard clause | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | Extract generator | — | — | — | — | ⚪ |
 | Move to module | — | — | — | ⚪ | ⚪ |
 
-✅ available · 🚧 in development · ⚪ experimental: may change behavior · ❌ not yet · — not applicable to the language
+✅ available · 🚧 in development and hardening · ⚪ proof-of-concept, may change your program · ❌ not yet implemented · — not applicable to the language
 
 For C# and Python, the last adversarial passes over the ✅ refactorings found nothing; they were run by Sonnet, a weaker attacker than Fable, so they are weaker evidence.
 
