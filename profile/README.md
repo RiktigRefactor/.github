@@ -20,19 +20,6 @@ No "slop".
 
 Each language implements the [RiktigRefactor specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), which defines the principles, refactoring specs, protocol, and shared test format.
 
-<!-- include: repos-table. path: /profile/repos-table.include.md -->
-| Repo | What it is | Status |
-|---|---|---|
-| [RiktigRefactor.CPP](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | C++ implementation, built on clang LibTooling | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-| [RiktigRefactor.CSharp](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | C# implementation, built on Roslyn | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-| [RiktigRefactor.FuzzTesting](https://github.com/RiktigRefactor/RiktigRefactor.FuzzTesting) | Tests the RiktigRefactor tools on real open-source projects | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-| [RiktigRefactor.Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | Java implementation, built on the JDK compiler API | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-| [RiktigRefactor.Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | Python implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-| [RiktigRefactor.TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | TypeScript implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
-<!-- endInclude -->
-
-## Refactorings
-
 | Refactoring | C++ | C# | Java | TypeScript | Python |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
@@ -66,6 +53,8 @@ For C# and Python, the last adversarial passes over the ✅ refactorings found n
 - Refactorings that make confusing code easier to read and understand
 - Refactorings for carving independent modules out of shared code
 - Refactorings for [Habit Hooks](https://github.com/habit-hooks/habit-hooks)
+
+What do you want to see next? Open an issue!
 
 ## What it's not
 
