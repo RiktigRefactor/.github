@@ -35,28 +35,28 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 | Refactoring | C++ | C# | Java | TypeScript | Python |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Rename | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
-| Extract IIFE | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
-| Make method static | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Move static member | ⚪ | ✅ | ⚪ | ⚪ | ✅ |
-| Convert static method to instance method | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Extract object from arguments | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Replace duplicate method with call | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Move to module level | — | — | — | ⚪ | ⚪ |
-| Remove dead assignment | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Inline variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Inline function | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Return from each branch | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Replace parameter with value | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Unroll loop | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Extract constant | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Extract variable | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Remove unused import | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Introduce guard clause | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| Extract generator | — | — | — | — | ⚪ |
-| Move to module | — | — | — | ⚪ | ⚪ |
+| Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Make method static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Move static member | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Convert static method to instance method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract object from arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Replace duplicate method with call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Move to module level | — | — | — | 🟡 | 🟡 |
+| Remove dead assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Inline variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Inline function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Return from each branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Replace parameter with value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Unroll loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Remove unused import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Introduce guard clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract generator | — | — | — | — | 🟡 |
+| Move to module | — | — | — | 🟡 | 🟡 |
 
-✅ available · 🚧 in development and hardening · ⚪ proof-of-concept, may change your program · ❌ not yet implemented · — not applicable to the language
+✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
 
 For C# and Python, the last adversarial passes over the ✅ refactorings found nothing; they were run by Sonnet, a weaker attacker than Fable, so they are weaker evidence.
 
