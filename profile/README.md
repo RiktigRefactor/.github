@@ -20,7 +20,7 @@ No "slop".
 
 Each language implements the [RiktigRefactor specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), which defines the principles, refactoring specs, protocol, and shared test format.
 
-| Refactoring | C++ | C# | Java | TypeScript | Python |
+| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) |
 |---|:-:|:-:|:-:|:-:|:-:|
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
 | Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
