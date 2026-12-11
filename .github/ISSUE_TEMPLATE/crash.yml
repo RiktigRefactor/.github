@@ -1,0 +1,44 @@
+name: Crash or other problem
+description: The tool crashed, hung, or did something else wrong.
+title: "Crash: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem.
+        `riktig-<language> report-issue` prints a draft of this form, ready for `gh issue create --body-file`.
+  - type: textarea
+    attributes:
+      label: Tool and environment
+      description: The tool and its version, your operating system, and the runtime. `report-issue` prints these.
+      placeholder: |
+        riktig-cs 0.1.1
+        Windows 10.0.26300
+        .NET 10.0.1
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Command or request
+      description: The exact command line, or the MCP or batch request.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Minimal input
+      description: The smallest standalone program that still shows the problem. Leave out code you may not share.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+      description: The error output, including any stack trace.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected
+      description: What the tool should have done.
+    validations:
+      required: true

@@ -1,0 +1,44 @@
+name: Wrong or unhelpful refusal
+description: The tool refused a refactoring that looks safe, or its refusal didn't help you fix the request.
+title: "Refusal: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Refusing is always allowed, but a refusal should be needed and should tell you what to do next.
+        `riktig-<language> report-issue` prints a draft of this form, ready for `gh issue create --body-file`.
+  - type: textarea
+    attributes:
+      label: Tool and environment
+      description: The tool and its version, your operating system, and the runtime. `report-issue` prints these.
+      placeholder: |
+        riktig-cs 0.1.1
+        Windows 10.0.26300
+        .NET 10.0.1
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Command or request
+      description: The exact command line, or the MCP or batch request.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Minimal input
+      description: The smallest standalone program that still shows the problem. Leave out code you may not share.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What happened
+      description: The refusal code and message, and what you tried after following its suggestion.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected
+      description: Why the refactoring looks safe, or what the message should have said.
+    validations:
+      required: true
