@@ -18,7 +18,7 @@ riktig-XX skill
 | Package | Runtime | Published |
 | --- | --- | :-: |
 | `riktig-ts` | Node; no launcher. | ✅ |
-| `riktig-py` | The user's Python 3.13 or later: virtual environment, `py -3`, `python3`, `python`. | |
+| `riktig-py` | The user's Python 3.13 or later: virtual environment, `py -3`, `python3`, `python`. | ✅ |
 | `riktig-cs` | The user's .NET SDK (`MSBuildWorkspace` needs it); ship the framework-dependent dll. | |
 | `riktig-java` | A bundled `jlink`ed Java 25, one platform package each. | |
 | `riktig-cpp` | None; native binaries, one platform package each, as `optionalDependencies`. | |
