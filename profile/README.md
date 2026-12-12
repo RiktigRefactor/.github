@@ -24,6 +24,7 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 |---|:-:|:-:|:-:|:-:|:-:|
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
 | Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Extract method | 🚧 | 🚧 | 🚧 | 🚧 | 🚧 |
 | Make method static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
 | Move static member | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
 | Convert static method to instance method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
