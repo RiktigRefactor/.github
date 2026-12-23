@@ -6,3 +6,4 @@
 | [RiktigRefactor.Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | Java implementation, built on the JDK compiler API | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
 | [RiktigRefactor.Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | Python implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
 | [RiktigRefactor.TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | TypeScript implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
+| [RiktigRefactor.Python2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |  |  |
