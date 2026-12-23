@@ -24,25 +24,25 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 |---|:-:|:-:|:-:|:-:|:-:|
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
 | Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
-| Extract method | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
-| Make method static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Move static member | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
-| Convert static method to instance method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Extract object from arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Replace duplicate method with call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Move to module level | — | — | — | 🟡 | 🟡 |
-| Remove dead assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Inline variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Inline function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Return from each branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Replace parameter with value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Unroll loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Extract constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Extract variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Remove unused import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Introduce guard clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
-| Extract generator | — | — | — | — | 🟡 |
-| Move to module | — | — | — | 🟡 | 🟡 |
+| Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ |
+| Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Move to Module Level | — | — | — | 🟡 | 🟡 |
+| Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Remove Unused Import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 |
+| Extract Generator | — | — | — | — | 🟡 |
+| Move to Module | — | — | — | 🟡 | 🟡 |
 
 ✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
 
