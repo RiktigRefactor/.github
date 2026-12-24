@@ -22,27 +22,27 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 | Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ❌ |
+| Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
 | Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
 | Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
-| Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ | ❌ |
-| Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Move to Module Level | — | — | — | 🟡 | 🟡 | ❌ |
-| Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
+| Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
+| Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Move to Module Level | — | — | — | 🟡 | 🟡 | — |
+| Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
-| Remove Unused Import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | ❌ |
-| Extract Generator | — | — | — | — | 🟡 | ❌ |
-| Move to Module | — | — | — | 🟡 | 🟡 | ❌ |
+| Remove Unused Import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Generator | — | — | — | — | 🟡 | — |
+| Move to Module | — | — | — | 🟡 | 🟡 | — |
 
 ✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
 
