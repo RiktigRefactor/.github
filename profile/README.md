@@ -25,8 +25,9 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
 | Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
 | Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
-| Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
 | Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
+| Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
@@ -38,7 +39,6 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
 | Remove Unused Import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Generator | — | — | — | — | 🟡 | — |
