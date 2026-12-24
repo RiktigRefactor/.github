@@ -30,11 +30,11 @@ riktig-XX skill
 1. Add `package.json`: `bin`, `files` limited to what runs, version matching the language's own.
 1. Test the launcher; add `node` to `.mise.toml` if the tests need it.
 1. README: an npm badge, and an **Install** section before **What it can do**.
-1. Add a publish job: push to main only builds the package and uploads it as a workflow artifact; a manual run publishes, without a version `X.Y.Z-main.N` as `next`, and with one that version as `latest`. Use npm trusted publishing, gated by a repository variable, from a top-level workflow: npm matches the workflow that was triggered, not a reusable one it calls.
+1. Add a publish job: push to main only builds the package and uploads it as a workflow artifact; a manual run publishes, without a version `X.Y.Z-main.N` as `next`, and with one that version as `latest`. Use npm trusted publishing, from a top-level workflow: npm matches the workflow that was triggered, not a reusable one it calls.
 1. Run `./build-and-test`, then install the packed tarball into a scratch project and try it.
 1. Commit: `^ F Add a skill command…`, then `. e Publish to npm as riktig-XX`.
 1. Publish the first version by hand: `npm publish`, after `npm login` once per machine. The npm account needs 2FA turned on, or it fails with `E403`; approve each publish in the browser. npm shows `0.0.0-stage` for several minutes first.
-1. On npmjs.com, add the workflow as the trusted publisher. Set the repository variable: `gh variable set NAME --body true --repo RiktigRefactor/REPO`.
+1. On npmjs.com, add the workflow as the trusted publisher.
 1. Bump the version past the published one (in every file that holds it), push, run the publish workflow by hand, and check `npm view riktig-XX dist-tags`.
 1. Mark the language ✅ in the table above.
 
