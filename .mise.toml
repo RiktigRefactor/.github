@@ -1,7 +1,7 @@
 [tools]
-dotnet = "11.0.100"
-gh = "2.105.0"
-node = "24.22.3"
+dotnet = "11.0.101"
+gh = "2.108.0"
+node = "26.15.1"
 
 [tasks.mdsnippets]
 description = "Update snippets and the table of contents in markdown files"
