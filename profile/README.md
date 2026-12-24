@@ -46,7 +46,9 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 ✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
 
-For C# and Python, the last adversarial passes over the ✅ refactorings found nothing; they were run by Sonnet, a weaker attacker than Fable, so they are weaker evidence.
+The Last adversarial passes over the ✅ refactorings found nothing; they were run by Sonnet, a weaker attacker than Fable, so they are weaker evidence.
+
+Python 2 is limited to just a handful of refactorings, just enough to get code under test so it can be safely migrated to Python 3. @ai: reference https://github.com/RiktigRefactor/RiktigRefactor.Python2/blob/main/docs/safe-2-to-3-migration.md
 
 ### Future direction
 
