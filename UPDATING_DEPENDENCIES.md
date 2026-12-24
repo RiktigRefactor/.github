@@ -1,7 +1,8 @@
 # Updating dependencies
 
 Dependabot updates the GitHub Actions and the .NET tools in `.config/dotnet-tools.json`.
-No workflow runs on its pull requests, so check and merge them by hand.
+[A workflow](.github/workflows/dependabot-auto-merge.yml) merges its pull requests once every check has passed.
+The check runs the README generators, without committing what they write.
 These are updated by hand:
 
 - .NET SDK, Node and gh: their versions in `.mise.toml`.
