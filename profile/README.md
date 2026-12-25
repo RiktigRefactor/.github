@@ -1,3 +1,5 @@
+![RiktigRefactor: Safe refactoring, built for AI agents](https://raw.githubusercontent.com/RiktigRefactor/.github/main/brand/banner.png)
+
 # RiktigRefactor
 
 **Safe refactoring, built for AI agents.**
