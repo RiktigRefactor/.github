@@ -18,6 +18,8 @@ Instead of asking an agent to refactor code by editing it, the agent can run the
 This should use a fraction of the tokens and produce results of consistently higher quality than direct agentic editing.
 No "slop".
 
+A refactoring can commit its own change: in [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) and [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python), the command-line option `--commit` applies it and commits just the files it edited, with a [commit message that says what was done](https://github.com/RiktigRefactor/RiktigRefactor.Spec/blob/main/commit-message-generation.md).
+
 ## Languages
 
 Each language implements the [RiktigRefactor specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), which defines the principles, refactoring specs, protocol, and shared test format.
