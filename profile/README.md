@@ -24,33 +24,66 @@ A refactoring can commit its own change: in [C#](https://github.com/RiktigRefact
 
 Each language implements the [RiktigRefactor specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), which defines the principles, refactoring specs, protocol, and shared test format.
 
+### Extract and inline
+
+| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
+| Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
+| Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
+| Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Extract Generator | ❌ | — | — | ❌ | 🟡 | — |
+| Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+
+### Names and variables
+
 | Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
-| Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
-| Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
+| Split Variable | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Remove Unused Import / Using / Include | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+
+### Functions and members
+
+| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
-| Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
+| Move to Module | — | — | — | 🟡 | 🟡 | — |
+| Move to Module Level | — | — | — | 🟡 | 🟡 | — |
 | Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Move to Module Level | — | — | — | 🟡 | 🟡 | — |
-| Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Introduce Parameter | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
 | Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Remove Unused Import | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Reorder Parameters | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Remove Unused Returned Value | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+
+### Conditionals and loops
+
+| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Generator | — | — | — | — | 🟡 | — |
-| Move to Module | — | — | — | 🟡 | 🟡 | — |
+| Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
+| Introduce Empty Conditional | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Remove Empty Conditional | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Replace Condition with Known Value | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Simplify Constant Condition | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Collapse Else-If | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Expand Else-If | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Split And-Condition | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Join Nested Ifs | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Chain Exclusive Ifs | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Consolidate Duplicate Conditional Fragments | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Move Statement into Branches | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
 ✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
 
-The last adversarial passes over the ✅ refactorings found nothing; they were run by Sonnet, a weaker attacker than Fable, so they are weaker evidence.
+On 2026-12-25 and 2026-12-26, Fable attacked the ✅ refactorings of Python and C#.
+In Python, about 10,900 tries, of which about 4,980 were accepted, found two bugs: one is fixed and the other is documented as a limitation; in C#, 477 tries, of which 141 were accepted, found no undocumented change.
 
 Python 2 is limited to a handful of refactorings, just enough to get code under test so that it can be [safely migrated to Python 3](https://github.com/RiktigRefactor/RiktigRefactor.Python2/blob/main/docs/safe-2-to-3-migration.md).
 
