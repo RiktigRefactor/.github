@@ -26,58 +26,58 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 ### Extract and inline
 
-| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+| Refactoring | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Extract IIFE | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
-| Extract Method | 🟡 | ✅ | 🟡 | 🟡 | ✅ | 🚧 |
+| Extract IIFE | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🚧 |
+| Extract Method | ✅ | ✅ | 🟡 | 🟡 | 🟡 | 🚧 |
 | Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
 | Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Generator | ❌ | — | — | ❌ | 🟡 | — |
+| Extract Generator | — | 🟡 | ❌ | — | ❌ | — |
 | Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
 ### Names and variables
 
-| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+| Refactoring | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Rename | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
-| Split Variable | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Rename | ✅ | ✅ | 🟡 | 🟡 | 🟡 | — |
+| Split Variable | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Remove Unused Import / Using / Include | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
 ### Functions and members
 
-| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+| Refactoring | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Move Static Member | 🟡 | ✅ | 🟡 | 🟡 | ✅ | — |
-| Move to Module | — | — | — | 🟡 | 🟡 | — |
-| Move to Module Level | — | — | — | 🟡 | 🟡 | — |
+| Move Static Member | ✅ | ✅ | 🟡 | 🟡 | 🟡 | — |
+| Move to Module | — | 🟡 | — | — | 🟡 | — |
+| Move to Module Level | — | 🟡 | — | — | 🟡 | — |
 | Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Introduce Parameter | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Introduce Parameter | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
 | Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Reorder Parameters | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Reorder Parameters | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Remove Unused Returned Value | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
+| Remove Unused Returned Value | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
 
 ### Conditionals and loops
 
-| Refactoring | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
+| Refactoring | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Introduce Empty Conditional | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
-| Remove Empty Conditional | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
-| Replace Condition with Known Value | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
-| Simplify Constant Condition | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
-| Collapse Else-If | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
-| Expand Else-If | ❌ | ❌ | ❌ | ❌ | 🟡 | — |
-| Split And-Condition | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
-| Join Nested Ifs | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
-| Chain Exclusive Ifs | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
-| Consolidate Duplicate Conditional Fragments | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
-| Move Statement into Branches | ❌ | 🟡 | ❌ | ❌ | 🟡 | — |
+| Introduce Empty Conditional | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Remove Empty Conditional | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Replace Condition with Known Value | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Simplify Constant Condition | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Collapse Else-If | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Expand Else-If | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Split And-Condition | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Join Nested Ifs | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Chain Exclusive Ifs | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Consolidate Duplicate Conditional Fragments | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Move Statement into Branches | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Unroll Loop | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
 ✅ available · 🚧 in development and hardening · 🟡 proof-of-concept, may change behavior of your program · ❌ not yet implemented · — not applicable to the language
