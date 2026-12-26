@@ -101,7 +101,6 @@ What do you want to see next? Open an issue!
 These refactorings are not fast.
 They aim for correctness over performance.
 They don't cache the symbol table between executions, like many IDEs do.
-Be sure to use batch mode if you need to execute multiple refactorings, to save the cost of loading the project repeatedly.
 
 This isn't "best effort".
 These refactorings aren't just about speeding up the kinds of manual editing you might have done otherwise.
