@@ -116,6 +116,7 @@ Thanks!
 ## Get involved
 
 Start with the [specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), then see the `CONTRIBUTING.md` in the repo for your language.
+To try it, follow the [Gilded Rose tutorial](https://github.com/RiktigRefactor/RiktigRefactor.Tutorial.GildedRose), which uses Python.
 
 <details>
 <summary>Build status</summary>
