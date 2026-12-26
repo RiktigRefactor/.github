@@ -41,7 +41,7 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 
 | Refactoring | [C#](https://github.com/RiktigRefactor/RiktigRefactor.CSharp) | [Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | [C++](https://github.com/RiktigRefactor/RiktigRefactor.CPP) | [Java](https://github.com/RiktigRefactor/RiktigRefactor.Java) | [TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | [Python 2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| Rename | ✅ | ✅ | 🟡 | 🟡 | 🟡 | — |
+| Rename | ✅ | ✅ | 🟡 | ✅ | 🟡 | — |
 | Split Variable | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Remove Unused Import / Using / Include | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
