@@ -55,11 +55,11 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Move to Module Level | — | 🟡 | — | — | 🟡 | — |
 | Make Method Static | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Convert Static Method to Instance Method | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Introduce Parameter | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Introduce Parameter | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Replace Parameter with Value | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Reorder Parameters | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Replace Duplicate Method with Call | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Remove Unused Returned Value | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Remove Unused Returned Value | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 
 ### Conditionals and loops
 
