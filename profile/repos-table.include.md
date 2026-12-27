@@ -7,3 +7,4 @@
 | [RiktigRefactor.Python](https://github.com/RiktigRefactor/RiktigRefactor.Python) | Python implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
 | [RiktigRefactor.TypeScript](https://github.com/RiktigRefactor/RiktigRefactor.TypeScript) | TypeScript implementation | ![Status: early development](https://img.shields.io/badge/status-early%20development-orange) |
 | [RiktigRefactor.Python2](https://github.com/RiktigRefactor/RiktigRefactor.Python2) |  |  |
+| [RiktigRefactor.Tutorial.GildedRose](https://github.com/RiktigRefactor/RiktigRefactor.Tutorial.GildedRose) |  |  |
