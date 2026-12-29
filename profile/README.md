@@ -11,6 +11,9 @@ The bar: select an arbitrary chunk in the middle of a 10,000-line method, extrac
 
 When Riktig cannot prove a transformation is safe, it refuses with a clear reason instead of guessing.<!-- endInclude -->
 
+To try it, follow the [Gilded Rose tutorial](https://github.com/RiktigRefactor/RiktigRefactor.Tutorial.GildedRose), which uses Python.
+
+
 ## More AI and Less AI
 
 RiktigRefactor is built primary for use by AI coding agents.
@@ -117,7 +120,6 @@ Thanks!
 ## Get involved
 
 Start with the [specification](https://github.com/RiktigRefactor/RiktigRefactor.Spec), then see the `CONTRIBUTING.md` in the repo for your language.
-To try it, follow the [Gilded Rose tutorial](https://github.com/RiktigRefactor/RiktigRefactor.Tutorial.GildedRose), which uses Python.
 
 <details>
 <summary>Build status</summary>
