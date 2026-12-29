@@ -33,7 +33,7 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 | Extract Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | 🚧 |
 | Extract Constant | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Extract Object from Arguments | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Extract Generator | — | 🟡 | ❌ | — | ❌ | — |
+| Extract Generator | — | 🟡 | — | — | ❌ | — |
 | Inline Variable | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Inline Function | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
@@ -43,6 +43,8 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Rename | ✅ | ✅ | 🟡 | 🟡 | 🟡 | — |
 | Split Variable | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
+| Add Type Annotation | — | 🟡 | — | — | ❌ | — |
+| Change Type Annotation | — | 🟡 | — | — | ❌ | — |
 | Remove Dead Assignment | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Remove Unused Import / Using / Include | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 
@@ -67,9 +69,9 @@ Each language implements the [RiktigRefactor specification](https://github.com/R
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
 | Introduce Guard Clause | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
 | Return from Each Branch | 🟡 | 🟡 | 🟡 | 🟡 | 🟡 | — |
-| Introduce Empty Conditional | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Introduce Empty Conditional | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Remove Empty Conditional | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
-| Replace Condition with Known Value | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
+| Replace Condition with Known Value | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Simplify Constant Condition | 🟡 | 🟡 | ❌ | ❌ | ❌ | — |
 | Collapse Else-If | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
 | Expand Else-If | ❌ | 🟡 | ❌ | ❌ | ❌ | — |
