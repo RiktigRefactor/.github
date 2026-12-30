@@ -1,5 +1,8 @@
+[settings]
+# Mise installs the .NET SDK that global.json asks for, so only that file sets its version.
+idiomatic_version_file_enable_tools = ["dotnet"]
+
 [tools]
-dotnet = "11.0.101"
 gh = "2.108.0"
 node = "26.15.1"
 
